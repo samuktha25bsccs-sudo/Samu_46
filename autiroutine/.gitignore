@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+www/
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+apk/*.apk
+native/.gradle/
+native/local.properties
+native/build/
+native/app/build/
+apk/*.apk
+apk/*.aab
+*.jks
+*.keystore
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Environment & IDE
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
